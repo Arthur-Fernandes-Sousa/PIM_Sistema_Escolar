@@ -1,0 +1,16 @@
+Nome Completo: arthur fernandes de sousa
+R.A: r921123
+Curso: a.d.s - análise e desenvolvimento de sistemas
+Turma: ads1
+Nome Completo: lucas felipe bastazini
+R.A: r8632g7
+Curso: a.d.s - análise e desenvolvimento de sistemas
+Turma: ads2
+Nome Completo: paola vitoria de souza
+R.A: f3646h8
+Curso: a.d.s - análise e desenvolvimento de sistemas
+Turma: ads2
+Nome Completo: raphael lima lopes
+R.A: f3616j5
+Curso: a.d.s - análise e desenvolvimento de sistemas
+Turma: ads2

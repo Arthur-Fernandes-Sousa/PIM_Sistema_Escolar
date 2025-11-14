@@ -1,0 +1,15 @@
+Curso: A.D.S - Análise E Desenvolvimento De Sistemas, Turma: ADS1, Matéria: AED, Aula: 1
+Aluno: Arthur Fernandes De Sousa, RA: R921123, Status: Presente
+---
+Curso: A.D.S - Análise E Desenvolvimento De Sistemas, Turma: ADS1, Matéria: AED, Aula: 1
+Aluno: Paola, RA: 121312, Status: Presente
+---
+Curso: A.D.S - Análise E Desenvolvimento De Sistemas, Turma: ADS2, Matéria: LDP, Aula: 1
+Aluno: Raphael Lima Lopes, RA: F3616J5, Status: Falta
+---
+Curso: A.D.S - Análise E Desenvolvimento De Sistemas, Turma: ADS2, Matéria: LDP, Aula: 1
+Aluno: Paola Vitoria De Souza, RA: F3646H8, Status: Presente
+---
+Curso: A.D.S - Análise E Desenvolvimento De Sistemas, Turma: ADS2, Matéria: LDP, Aula: 1
+Aluno: Lucas Felipe Bastazini, RA: R8632G7, Status: Presente
+---
